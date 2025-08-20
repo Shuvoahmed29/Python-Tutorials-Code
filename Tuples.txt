@@ -1,0 +1,23 @@
+Tuples
+ - Tuples are used to store multiple items in a single variable.
+ - Similar to a Python list. 
+ - The primary difference is that we cannot modify a tuple once it is created.
+    - Ordered
+    - Immutable
+    - Allow duplicates
+    - Heterogeneous
+    - Fixed size
+
+Tuple Methods
+    - count()
+    - index()
+    - len()
+
+Tuple Slicing
+
+Looping Through a Tuple
+
+Converting Between Lists and Tuples
+
+
+

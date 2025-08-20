@@ -1,0 +1,26 @@
+Lists
+It is a built-in dynamic sized array that is used to store an ordered collection of items.
+    - Ordered
+    - Mutable
+    - Allow duplicates
+    - Heterogeneous
+    - Dynamic size
+
+List Methods
+    - len()
+    - append()
+    - insert()
+    - index()
+    - remove()
+    - pop()
+    - copy()
+    - clear()
+    - count()
+    - sort()
+    - reverse()
+    - extend()
+
+    
+    - List Slicing
+    - Looping Through a List
+

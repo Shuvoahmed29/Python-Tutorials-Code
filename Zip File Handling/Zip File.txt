@@ -1,0 +1,16 @@
+Zip File:
+ A zip file is a file format that compresses multiple files 
+ into one, making them smaller in size and easier to share.
+
+    - Create a Zip file.
+    - Extract all files from Zip.
+    - All file List.
+    - Extract file from Zip.
+    - Appending Files to an Existing Zip File.
+    - Read the contents of a Zip file without extracting.
+    - Directory to Zip File.
+    - Reading Files from a Zip Archive.
+    - Quick overview of the shutil module.
+        - Unpack archive.
+        - Compressing a Single File.
+    - All information about a Zip file.

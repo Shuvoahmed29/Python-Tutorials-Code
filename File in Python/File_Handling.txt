@@ -1,0 +1,39 @@
+File Handling:
+File handling refers to the process of performing operations on 
+a file such as creating, opening, reading, writing and closing it, 
+through a programming interface.
+
+Two types of files can be handled in Python:
+    - Text Files(.txt,.csv,.log,.json,.html,.xml,.md)
+    - Binary Files(.mp4,.mov,.png,.jpeg,.gif,.mp3,.exe,.zip,.pdf,.iso)
+
+    1.Opening Files 
+        - File Modes(t,b,r,w,a,r+,w+,a+)
+    
+    2.Performing File Operations
+        - Reading Files
+        - Writing to Files
+    
+    3.Managing Files
+        - Closing Files
+        - Renaming Files
+        - Deleting Files
+    
+    4. Using with Statement
+
+Directory Handling:
+Directory handling is the process of organizing and managing files 
+and folders on a computer's file system. This includes tasks like 
+creating, renaming, deleting, and listing directories.
+
+    - Create Directory
+    - Creating File in Directory
+    - Reading File
+    - writing File
+    - Renaming File 
+    - Deleting File
+    - Listing File
+    - Current Working Directory
+    - Renaming Directory
+    - Deleting Directory
+

@@ -1,0 +1,47 @@
+Numbers in Python
+- Python supports three types of numbers:
+    - Integers,
+    - Floating-point numbers (floats)
+    - complex numbers
+
+Basic Arithmetic Operations
+    - Addition
+    - Subtraction
+    - Multiplication
+    - Division
+    - Floor Division/Integer division
+    - Modulus/Remainder
+    - Exponentiation/Power
+
+Type Conversion
+    - Convert int to float
+    - Convert float to int
+    - Convert int to complex
+
+Math Module
+    - Square root
+    - Power
+    - Trigonometric functions
+    - Logarithmic functions
+    - Factorial
+    - Greatest common divisor
+    - Absolute value
+    - Floor and Ceiling
+    - Constants
+
+Operator Precedence
+- Operators with higher precedence are evaluated before operators with lower precedence.
+    - Parentheses ()
+    - Exponentiation (**)
+    - Unary plus, Unary minus, Bitwise NOT ( +x , -x , ~x )
+    - Multiplication, Division, Floor division, Modulus ( * , / , // , % )
+    - Addition, Subtraction ( + , - )
+    - Bitwise shift ( << , >> )
+    - Bitwise AND ( & )
+    - Bitwise XOR ( ^ )
+    - Bitwise OR ( | )
+    - Comparisons, Identity, Membership ( == , != , > , < , >= , <= , is , is not , in , not in )
+    - Logical NOT ( not )
+    - Logical AND ( and )
+    - Logical OR ( or )
+

@@ -1,0 +1,32 @@
+Sets in Python:
+ - Sets are used to store multiple items in a single variable.
+    - Unordered
+    - Mutable
+    - No duplicates
+    - Heterogeneous
+    - Dynamic size
+
+Set Methods:
+    - add()
+    - clear()
+    - copy()
+    - pop()
+    - remove() ->Error
+    - discard() ->Not Error
+    - update(list/tuple/set/dictonary)
+     
+    
+    - union() ->all
+    - intersection() ->Common
+    - intersection_update() ->on this set
+    - difference() ->substract
+    - difference_update() ->on this set
+    - symmetric_difference() -> difference()+update()
+    - symmetric_difference_update() ->on this set
+    - issubset()
+    - issuperset()
+    - isdisjoint()
+
+Looping Through a Set
+
+

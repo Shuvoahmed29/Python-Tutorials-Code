@@ -1,0 +1,19 @@
+If Statements
+ -The if statement executes a block of code if a 
+ specified condition is True .
+
+Else Statements
+ -The else statement executes a block of code if 
+ the if condition is False .
+
+Else If (Elif) Statements
+ -The elif statement allows you to check multiple conditions.
+
+Combining If , Elif , and Else Statements
+
+Nested If Statements
+ -You can also nest if statements within other if statements to 
+ check more complex conditions.
+
+Short Hand If Else Statements
+

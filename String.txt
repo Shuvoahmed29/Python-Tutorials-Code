@@ -1,0 +1,87 @@
+String:
+- Strings is a sequences of characters enclosed within single ( ' ' ), 
+double ( "" ), or triple quotes ( ''' ''' or """ """ ).
+- They are immutable data types(cannot be changed once created).
+
+-----------------------------------------------------------------------------------
+Single Quotes ( ' ' ):
+- Best for short strings, especially when the string contains double quotes.
+- Can be escaped using a backslash ( \ ).
+
+-----------------------------------------------------------------------------------
+Double Quotes ( " " ):
+- Best for short strings, especially when the string contains single quotes.
+- Can be escaped using a backslash ( \ ).
+
+-----------------------------------------------------------------------------------
+Triple Single Quotes ( ''' ''' ):
+- Ideal for multi-line strings and when the string contains both single 
+and double quotes.
+- Preserves the formatting, including line breaks and indentation.
+
+-----------------------------------------------------------------------------------
+Triple Double Quotes ( """ """ ):
+- Also ideal for multi-line strings and commonly used for docstrings(multi-line comments).
+- Preserves the formatting, including line breaks and indentation.
+
+
+-----------------------------------------------------------------------------------
+String Indexing:
+
+Positive Indexing:
+- Starts from 0 and goes up to len(string) - 1 .
+- Index 0 refers to the first character, index 1 to the second character,and so on.
+
+-----------------------------------------------------------------------------------
+Negative Indexing:
+- Starts from -1 and goes backwards from the end of the string.
+- Index -1 refers to the last character, index -2 to the second last character, and so on.
+
+
+-----------------------------------------------------------------------------------
+String Slicing:
+- String slicing in Python allows you to extract a portion of a string using 
+a colon ( : ) syntax. The basic form of slicing is string[start:stop:step],
+- start is the index where the slice starts (inclusive).
+- stop is the index where the slice ends (exclusive).
+- step determines the step size or the increment between each index.
+
+
+-----------------------------------------------------------------------------------
+String Repetition:
+- String repetition is the process of repeating a string a specified number 
+of times. This can be done using the * operator.
+
+
+-----------------------------------------------------------------------------------
+String Concatenation:
+- String concatenation is the process of combining two or more strings into one. 
+This can be done using the + operator.
+- Using the + operator: str = str1 + str2
+- Using join() method: str = "".join([str1,str2])
+- Using the format() method : str = "{} {} !".format(str1,str2)
+- Modulus % formatting method: str = "%s %s"%(str1,str2)
+
+
+-----------------------------------------------------------------------------------
+String Methods:
+1. Convert to Uppercase: str.upper()
+2. Convert to Lowercase: str.lower()
+3. Converts the first character to upper case: str.capitalize()
+4. Title Case: str.title()
+5. Swap Case/Invert case of each letter: str.swapcase()
+6. Replace a substring: K = text.replace("old","new")
+7. Split String into a list: str.split("-")
+8. List to String: "-".join(str)
+9. Strip whitespace from both ends: str.strip()
+10. Remove leading whitespace: str.lstrip()
+11. Remove trailing whitespace: str.rstrip()
+12. Check is string start with a substring: str.startwith("Hello")
+13. Check if string end with a substring: str.endswith("world")
+14. Find the position of a substring: str.find("yes")
+15. Count occurrence of substring: str.count("ok")
+16. Check if all characters are alphanumeric: str.isalnum()
+17. Check if all characters are alphabetic: str.isalpha()
+18. Check if all character are digit: str.digit()
+19. Check if the string contain only whitespace: str.isspace()
+20. Check if the string is titlecased: str.istitle()

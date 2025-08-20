@@ -1,0 +1,22 @@
+Immutable Data Types(Not Changeable)
+
+    - In Python, immutable data types are those that, once created,
+    cannot be modified. If you try to change the content of an immutable object,
+    Python will create a new object rather than modifying the original.
+
+    - Integers ( int ): Whole numbers, positive or negative.
+    - Floating-point numbers ( float ): Numbers with a decimal point.
+    - Strings ( str ): Sequences of characters.
+    - Tuples ( tuple ): Ordered collections of items.
+    - Frozen Sets ( frozenset ): Immutable sets.
+    - Booleans(bool)
+
+Mutable Data Types(Changeable)
+
+    - In Python, mutable data types are those that can be changed after they
+    are created. You can modify their contents without creating a new object.
+
+    - Lists ( list ): Ordered collections of items.
+    - Dictionaries ( dict ): Collections of key-value pairs.
+    - Sets ( set ): Unordered collections of unique items.
+    - Byte Arrays(bytearray)

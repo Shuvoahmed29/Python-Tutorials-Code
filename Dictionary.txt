@@ -1,0 +1,24 @@
+Dictionary
+- Dictionaries are used to store data values in key:value pairs.
+    - Unordered
+    - Mutable
+    - Key uniqueness
+    - Heterogeneous
+    - Dynamic size
+    - Efficient key-based access
+
+Dictionary Methods
+    - keys()
+    - values()
+    - items()
+    - update()
+    - pop()
+    - popitem()
+    - clear()
+    - get()
+    - setdefault()
+    - copy()
+    - fromkeys()
+
+looping through a Dictionary
+

@@ -1,0 +1,30 @@
+Python Functions
+- A function is a block of code which only runs when it is called.
+    - Creating a Function
+    - Calling a Function
+    - Parameters
+    - Arguments
+    - Required Parameters
+    - Default Parameters
+    - Arbitrary Arguments/Variable Length Arguments(Tuple)
+    - Keyword Arguments(Dictionary)
+    - Function Return 
+        - Single Value Return
+        - Multiple Value Return(Tuple)
+        - Return Nothing
+        - Return List
+        - Return Set
+        - Return Dictionary
+        - Return for early exist
+    - Pass Statement
+    - Local Variable
+    - Global Variable
+    - Change Global Variable inside the Function
+
+Lambda Function
+- A lambda function is a small anonymous function.
+- small
+- No name
+- Inline
+- Simple & easy
+- Auto Return

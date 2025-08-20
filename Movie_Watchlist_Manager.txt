@@ -1,0 +1,20 @@
+Movie Watchlist Manager
+Overview:
+Create a CLI-based "Movie Watchlist Manager" application that helps users manage a list 
+of movies they want to watch.
+
+Features and Requirements:
+
+1. Add a Movie:
+-If the user selects "1" they can add a movie title to their watchlist.
+
+2.Delete a Movie:
+-If the user selects "2" they can remove a specific movie title from the watchlist.
+-Validate if the movie exists in the list before removing it.
+
+3. View All Movie:
+-If the user selects "3" show all movies.
+-If the list is empty, display an appropriate message.
+
+4.Exit:
+If the user selects "4" the program will terminate.
